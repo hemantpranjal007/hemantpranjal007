@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420">
+<rect width="800" height="420" rx="16" fill="#0a0d18" stroke="#1a2036"/>
+<line x1="0" y1="44" x2="800" y2="44" stroke="#1a2036"/>
+<circle cx="26" cy="22" r="6" fill="#ef4444"/><circle cx="46" cy="22" r="6" fill="#f59e0b"/><circle cx="66" cy="22" r="6" fill="#10b981"/>
+<text x="400" y="27" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#6b7280">hemant@mvit-workspace ~</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14">
+<text x="28" y="80" fill="#8b7cf6" >$</text><text x="46" y="80" fill="#e5e7eb" >who am i</text>
+<text x="46" y="106" fill="#ffffff" >Hemant Pranjal (CSE Sophomore @ Sir MVIT)</text>
+<text x="28" y="146" fill="#8b7cf6" >$</text><text x="46" y="146" fill="#e5e7eb" >cat stack.json</text>
+<text x="46" y="172" fill="#9ca3af" >primary:</text><text x="120" y="172" fill="#22d3ee" >"Python"</text><text x="400" y="172" fill="#9ca3af" >frontend:</text><text x="480" y="172" fill="#22d3ee" >"React.js"</text>
+<text x="46" y="198" fill="#9ca3af" >tools:</text><text x="120" y="198" fill="#c084fc" >"Power BI, Tableau"</text><text x="400" y="198" fill="#9ca3af" >backend:</text><text x="480" y="198" fill="#facc15" >"FastAPI"</text>
+<text x="28" y="244" fill="#8b7cf6" >$</text><text x="46" y="244" fill="#e5e7eb" >git status --short</text>
+<text x="46" y="274" fill="#e5e7eb" >M  AegisShield_AI (SAP_Hackfest)</text><text x="754" y="274" fill="#10b981" text-anchor="end" font-size="11" font-weight="700">SELECTED</text>
+<text x="46" y="300" fill="#e5e7eb" >M  FireGuard_YOLO11_CV</text><text x="754" y="300" fill="#38bdf8" text-anchor="end" font-size="11" font-weight="700">EVALUATED</text>
+<text x="46" y="326" fill="#e5e7eb" >M  IITDelhi_Blueprint_6.0</text><text x="754" y="326" fill="#c084fc" text-anchor="end" font-size="11" font-weight="700">TOP_8_BLR</text>
+<line x1="28" y1="350" x2="772" y2="350" stroke="#1a2036"/>
+<circle cx="34" cy="378" r="4" fill="#10b981"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="48" y="382" fill="#10b981" >SysOps: Online &amp; Deploy Ready</text><text x="772" y="382" fill="#6b7280" text-anchor="end">Bangalore, IN</text>
+<rect x="212" y="232" width="8" height="15" fill="#8b7cf6"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></rect>
+</g></svg>
