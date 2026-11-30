@@ -1,8 +1,8 @@
 <div align="center">
 
-<a href="https://hemant-portfolio-eight.vercel.app/"><img src="https://raw.githubusercontent.com/hemantpranjal007/hemantpranjal007/main/hero.svg" width="100%" alt="Hemant Pranjal"/></a>
+<img src="https://raw.githubusercontent.com/hemantpranjal007/hemantpranjal007/main/hero.svg" width="100%" alt="Hemant Pranjal"/>
 
-<p><a href="https://hemant-portfolio-eight.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit_Site-8b7cf6?style=for-the-badge&logo=vercel&logoColor=white"/></a> <a href="mailto:hemantpranjaldev@gmail.com"><img src="https://img.shields.io/badge/Let's_Talk-0a0d18?style=for-the-badge&logo=gmail&logoColor=white"/></a></p>
+<p><a href="https://hemant-portfolio-eight.vercel.app/"><img src="https://img.shields.io/badge/-PORTFOLIO-8b7cf6?style=for-the-badge&logo=vercel&logoColor=white"/></a> <a href="mailto:hemantpranjaldev@gmail.com"><img src="https://img.shields.io/badge/-CONTACT-0a0d18?style=for-the-badge&logo=gmail&logoColor=8b7cf6"/></a></p>
 
 
 </div>
@@ -15,7 +15,7 @@
 ## Commit History
 <img src="https://raw.githubusercontent.com/hemantpranjal007/hemantpranjal007/main/gitgraph.svg" width="100%" alt="git graph"/>
 
-<p align="center"><a href="https://hemant-portfolio-eight.vercel.app/#projects">Full case studies on the portfolio →</a> &nbsp;|&nbsp; <a href="https://github.com/hemantpranjal007/StarPitch-4.0">StarPitch 4.0</a> &nbsp;|&nbsp; <a href="https://github.com/hemantpranjal007/stockroom-inventory-system">Stockroom</a></p>
+<p align="center"><a href="https://github.com/hemantpranjal007/StarPitch-4.0">StarPitch 4.0</a> &nbsp;|&nbsp; <a href="https://github.com/hemantpranjal007/stockroom-inventory-system">Stockroom</a></p>
 
 ## Stack
 <p><img src="https://img.shields.io/badge/Python-0a0d18?style=flat-square&logo=python&logoColor=8b7cf6" /> <img src="https://img.shields.io/badge/JavaScript-0a0d18?style=flat-square&logo=javascript&logoColor=8b7cf6" /> <img src="https://img.shields.io/badge/React-0a0d18?style=flat-square&logo=react&logoColor=8b7cf6" /> <img src="https://img.shields.io/badge/Tailwind-0a0d18?style=flat-square&logo=tailwindcss&logoColor=8b7cf6" /> <img src="https://img.shields.io/badge/Vite-0a0d18?style=flat-square&logo=vite&logoColor=8b7cf6" /> <img src="https://img.shields.io/badge/FastAPI-0a0d18?style=flat-square&logo=fastapi&logoColor=8b7cf6" /> <img src="https://img.shields.io/badge/PyTorch-0a0d18?style=flat-square&logo=pytorch&logoColor=8b7cf6" /> <img src="https://img.shields.io/badge/OpenCV-0a0d18?style=flat-square&logo=opencv&logoColor=8b7cf6" /> <img src="https://img.shields.io/badge/Power_BI-0a0d18?style=flat-square&logo=powerbi&logoColor=8b7cf6" /> <img src="https://img.shields.io/badge/Tableau-0a0d18?style=flat-square&logo=tableau&logoColor=8b7cf6" /> <img src="https://img.shields.io/badge/Git-0a0d18?style=flat-square&logo=git&logoColor=8b7cf6" /></p>
