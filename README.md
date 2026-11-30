@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Hemant Pranjal"/>
+<img src="https://raw.githubusercontent.com/hemantpranjal007/hemantpranjal007/main/banner.svg" width="100%" alt="Hemant Pranjal"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=1200&color=8B7CF6&center=true&vCenter=true&width=640&lines=Full-stack+web+engineering;Computer+vision+with+YOLO11;Data+analytics+%2B+real-world+AI" alt="typing"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=1200&color=8B7CF6&center=true&vCenter=true&width=800&lines=Full-stack+web+engineering;Computer+vision+with+YOLO11;Data+analytics+%2B+real-world+AI" alt="typing"/>
 
 </div>
 
-<img src="./assets/neofetch.svg" width="100%" alt="terminal"/>
+<img src="https://raw.githubusercontent.com/hemantpranjal007/hemantpranjal007/main/neofetch.svg" width="100%" alt="terminal"/>
 
 ### About
 - 🎓 Sophomore CSE undergrad at SMVIT, Bengaluru
