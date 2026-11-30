@@ -1,22 +1,50 @@
-# 💫 About Me:
-🎓 Sophomore CSE Undergraduate at SMVIT Bengaluru<br><br>
-💻 Focused on Full-Stack Web Development, Data Structures & Algorithms, and Machine Learning<br><br>
-🚀 Technical Executive at Entrepreneurship Cell, SMVIT — building high-performance landing pages and interactive event interfaces<br><br>
-🛠️ Built an automated Smoke & Fire Detection pipeline using Python, YOLO11, and OpenCV, along with responsive modern web platforms<br><br>
-🏆 Shortlisted among the Top 8 teams in Bengaluru for eDC IIT Delhi's Blueprint 6.0 (DeepTech & AI Track)<br><br>
-🌱 Actively problem-solving in Python (DSA) and building scalable full-stack applications<br><br>
-📫 Reach me at: hemantpranjaldev@gmail.com
+<div align="center">
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hemantpranjal/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/hemantpranjal07) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hemantpranjaldev@gmail.com)
+<img src="./assets/banner.svg" width="100%" alt="Hemant Pranjal"/>
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=1200&color=8B7CF6&center=true&vCenter=true&width=640&lines=Full-stack+web+engineering;Computer+vision+with+YOLO11;Data+analytics+%2B+real-world+AI" alt="typing"/>
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=hemantpranjal007&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=hemantpranjal007&theme=github_dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=hemantpranjal007&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+</div>
 
----
-[![](https://komarev.com/ghpvc/?username=hemantpranjal007&icon=0&color=0)](https://visitcount.itsvg.in)
+<img src="./assets/neofetch.svg" width="100%" alt="terminal"/>
+
+### About
+- 🎓 Sophomore CSE undergrad at SMVIT, Bengaluru
+- 🚀 Technical Executive, E-Cell SMVIT: high-performance landing pages and interactive event interfaces
+- 🛠️ Built an automated Smoke & Fire Detection pipeline with Python, YOLO11 and OpenCV
+- 🏆 Top 8 teams in Bengaluru, eDC IIT Delhi's Blueprint 6.0 (DeepTech & AI Track)
+- 🌱 Solving DSA in Python and building scalable full-stack apps
+
+### Stack
+<p>
+<img src="https://img.shields.io/badge/Python-0a0d18?style=flat-square&logo=python&logoColor=8b7cf6" />
+<img src="https://img.shields.io/badge/JavaScript-0a0d18?style=flat-square&logo=javascript&logoColor=8b7cf6" />
+<img src="https://img.shields.io/badge/React-0a0d18?style=flat-square&logo=react&logoColor=8b7cf6" />
+<img src="https://img.shields.io/badge/Tailwind-0a0d18?style=flat-square&logo=tailwindcss&logoColor=8b7cf6" />
+<img src="https://img.shields.io/badge/Vite-0a0d18?style=flat-square&logo=vite&logoColor=8b7cf6" />
+<img src="https://img.shields.io/badge/FastAPI-0a0d18?style=flat-square&logo=fastapi&logoColor=8b7cf6" />
+<img src="https://img.shields.io/badge/PyTorch-0a0d18?style=flat-square&logo=pytorch&logoColor=8b7cf6" />
+<img src="https://img.shields.io/badge/OpenCV-0a0d18?style=flat-square&logo=opencv&logoColor=8b7cf6" />
+<img src="https://img.shields.io/badge/Power_BI-0a0d18?style=flat-square&logo=powerbi&logoColor=8b7cf6" />
+<img src="https://img.shields.io/badge/Tableau-0a0d18?style=flat-square&logo=tableau&logoColor=8b7cf6" />
+<img src="https://img.shields.io/badge/Git-0a0d18?style=flat-square&logo=git&logoColor=8b7cf6" />
+<img src="https://img.shields.io/badge/GitHub-0a0d18?style=flat-square&logo=github&logoColor=8b7cf6" />
+</p>
+
+### Stats
+<p>
+<img height="160" src="https://github-readme-stats.shion.dev/api?username=hemantpranjal007&show_icons=true&hide_border=true&bg_color=0a0d18&title_color=8b7cf6&icon_color=8b7cf6&text_color=c9d1d9&include_all_commits=true&count_private=true"/>
+<img height="160" src="https://github-readme-stats.shion.dev/api/top-langs/?username=hemantpranjal007&hide_border=true&bg_color=0a0d18&title_color=8b7cf6&text_color=c9d1d9&layout=compact&include_all_commits=true&count_private=true"/>
+</p>
+<img src="https://streak-stats.demolab.com/?user=hemantpranjal007&hide_border=true&background=0a0d18&ring=8b7cf6&fire=8b7cf6&currStreakLabel=c9d1d9&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=6b7280" />
+
+### Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0d18?style=flat-square&logo=linkedin&logoColor=8b7cf6)](https://www.linkedin.com/in/hemantpranjal/)
+[![X](https://img.shields.io/badge/X-0a0d18?style=flat-square&logo=x&logoColor=8b7cf6)](https://x.com/hemantpranjal07)
+[![Email](https://img.shields.io/badge/Email-0a0d18?style=flat-square&logo=gmail&logoColor=8b7cf6)](mailto:hemantpranjaldev@gmail.com)
+
+<div align="center">
+
+[![](https://komarev.com/ghpvc/?username=hemantpranjal007&icon=0&color=8b7cf6&style=flat-square)](https://visitcount.itsvg.in)
+
+</div>
