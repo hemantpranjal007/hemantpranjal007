@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="446" viewBox="0 0 800 446">
-<rect width="800" height="446" rx="16" fill="#0a0d18" stroke="#1a2036"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="446" viewBox="0 0 800 446"><defs><style>@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&amp;display=swap'); .pixel{font-family:'Press Start 2P',monospace;}</style></defs>
+<rect width="800" height="446" rx="0" fill="#0a0d18" stroke="#1a2036"/>
 <line x1="0" y1="44" x2="800" y2="44" stroke="#1a2036"/>
 <circle cx="26" cy="22" r="6" fill="#ef4444"/><circle cx="46" cy="22" r="6" fill="#f59e0b"/><circle cx="66" cy="22" r="6" fill="#10b981"/>
-<text x="400" y="27" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#6b7280">hemant@mvit-workspace ~</text>
+<text x="400" y="27" text-anchor="middle" class="pixel" font-size="9" fill="#6b7280">hemant@mvit-workspace</text>
 <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14">
 <text x="28" y="80" fill="#8b7cf6" >$</text><text x="46" y="80" fill="#e5e7eb" >who am i</text>
 <text x="46" y="106" fill="#ffffff" >Hemant Pranjal (CSE Sophomore @ Sir MVIT)</text>
