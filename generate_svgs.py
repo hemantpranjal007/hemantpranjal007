@@ -700,7 +700,7 @@ def build_hero(theme_name: str) -> str:
     p.append(
         f'<text x="46" y="195" font-family="{MONO}" font-size="15" font-weight="700" '
         f'fill="#f8f5df">'
-        f"Full-Stack &amp; Frontend Dev  ·  Data Analyst</text>"
+        f"Full-Stack Developer  ·  Data Analyst</text>"
     )
     p.append(
         f'<text x="46" y="216" font-family="{MONO}" font-size="12" '
