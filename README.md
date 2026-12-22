@@ -1,38 +1,126 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/hemantpranjal007/hemantpranjal007/main/hero.svg" width="100%" alt="Hemant Pranjal"/>
+<!-- Animated Minecraft Overworld Hero (adapts automatically to GitHub Light / Dark Mode) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img alt="Hemant Pranjal — Full-Stack & Frontend Developer, Data Analyst" src="./assets/hero-dark.svg" width="100%">
+</picture>
 
-<p><a href="https://hemant-portfolio-eight.vercel.app/"><img src="https://img.shields.io/badge/-PORTFOLIO-8b7cf6?style=for-the-badge&logo=vercel&logoColor=white"/></a> <a href="mailto:hemantpranjaldev@gmail.com"><img src="https://img.shields.io/badge/-CONTACT-0a0d18?style=for-the-badge&logo=gmail&logoColor=8b7cf6"/></a></p>
+<br/>
 
-
-</div>
-
-<img src="https://raw.githubusercontent.com/hemantpranjal007/hemantpranjal007/main/neofetch.svg" width="100%" alt="terminal"/>
-
-## System Map
-<img src="https://raw.githubusercontent.com/hemantpranjal007/hemantpranjal007/main/pipeline.svg" width="100%" alt="pipelines"/>
-
-## Commit History
-<img src="https://raw.githubusercontent.com/hemantpranjal007/hemantpranjal007/main/gitgraph.svg" width="100%" alt="git graph"/>
-
-<p align="center"><a href="https://github.com/hemantpranjal007/StarPitch-4.0">StarPitch 4.0</a> &nbsp;|&nbsp; <a href="https://github.com/hemantpranjal007/stockroom-inventory-system">Stockroom</a></p>
-
-## Stack
-<p><img src="https://img.shields.io/badge/Python-0a0d18?style=flat-square&logo=python&logoColor=8b7cf6" /> <img src="https://img.shields.io/badge/JavaScript-0a0d18?style=flat-square&logo=javascript&logoColor=8b7cf6" /> <img src="https://img.shields.io/badge/React-0a0d18?style=flat-square&logo=react&logoColor=8b7cf6" /> <img src="https://img.shields.io/badge/Tailwind-0a0d18?style=flat-square&logo=tailwindcss&logoColor=8b7cf6" /> <img src="https://img.shields.io/badge/Vite-0a0d18?style=flat-square&logo=vite&logoColor=8b7cf6" /> <img src="https://img.shields.io/badge/FastAPI-0a0d18?style=flat-square&logo=fastapi&logoColor=8b7cf6" /> <img src="https://img.shields.io/badge/PyTorch-0a0d18?style=flat-square&logo=pytorch&logoColor=8b7cf6" /> <img src="https://img.shields.io/badge/OpenCV-0a0d18?style=flat-square&logo=opencv&logoColor=8b7cf6" /> <img src="https://img.shields.io/badge/Power_BI-0a0d18?style=flat-square&logo=powerbi&logoColor=8b7cf6" /> <img src="https://img.shields.io/badge/Tableau-0a0d18?style=flat-square&logo=tableau&logoColor=8b7cf6" /> <img src="https://img.shields.io/badge/Git-0a0d18?style=flat-square&logo=git&logoColor=8b7cf6" /></p>
-
-## Activity
-<p>
-<img height="160" src="https://github-readme-stats.shion.dev/api?username=hemantpranjal007&show_icons=true&hide_border=true&bg_color=0a0d18&title_color=8b7cf6&icon_color=8b7cf6&text_color=c9d1d9&include_all_commits=true&count_private=true"/>
-<img height="160" src="https://github-readme-stats.shion.dev/api/top-langs/?username=hemantpranjal007&hide_border=true&bg_color=0a0d18&title_color=8b7cf6&text_color=c9d1d9&layout=compact&include_all_commits=true&count_private=true"/>
+<!-- Quick Action Bar -->
+<p align="center">
+  <a href="https://hemant-portfolio-eight.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-78c63d?style=for-the-badge&logo=vercel&logoColor=151716" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/hemantpranjal/"><img src="https://img.shields.io/badge/LINKEDIN-1c1f1c?style=for-the-badge&logo=linkedin&logoColor=68bfff" alt="LinkedIn"/></a>
+  <a href="mailto:hemantpranjaldev@gmail.com"><img src="https://img.shields.io/badge/EMAIL-1c1f1c?style=for-the-badge&logo=gmail&logoColor=f5c84b" alt="Email"/></a>
+  <a href="https://x.com/hemantpranjal07"><img src="https://img.shields.io/badge/X-1c1f1c?style=for-the-badge&logo=x&logoColor=f8f5df" alt="X"/></a>
 </p>
 
-## Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0d18?style=flat-square&logo=linkedin&logoColor=8b7cf6)](https://www.linkedin.com/in/hemantpranjal/)
-[![X](https://img.shields.io/badge/X-0a0d18?style=flat-square&logo=x&logoColor=8b7cf6)](https://x.com/hemantpranjal07)
-[![Email](https://img.shields.io/badge/Email-0a0d18?style=flat-square&logo=gmail&logoColor=8b7cf6)](mailto:hemantpranjaldev@gmail.com)
+<!-- Player Profile Card (Pixel Avatar, Spawn Info, Focus Tiers) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/player-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/player-light.svg">
+  <img alt="Player Profile — Hemant Pranjal" src="./assets/player-dark.svg" width="100%">
+</picture>
 
-<div align="center">
+<br/>
 
-[![](https://komarev.com/ghpvc/?username=hemantpranjal007&icon=0&color=8b7cf6&style=flat-square)](https://visitcount.itsvg.in)
+<!-- Featured Quests (2x2 Project Grid) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/quests-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/quests-light.svg">
+  <img alt="Featured Quests — Projects" src="./assets/quests-dark.svg" width="100%">
+</picture>
+
+<!-- Clickable Project Quick Links -->
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left">Quest / Project</th>
+      <th align="left">Role &amp; Highlight</th>
+      <th align="left">Stack</th>
+      <th align="center">Links</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Stockroom</b></td>
+      <td>Multi-tenant inventory &amp; POS billing · 20 REST APIs · 75+ tests</td>
+      <td><code>React</code> <code>Node</code> <code>Postgres</code> <code>Docker</code></td>
+      <td align="center"><a href="https://stockroom-inventory-system.onrender.com/">Live</a> · <a href="https://github.com/hemantpranjal007/stockroom-inventory-system">Repo</a></td>
+    </tr>
+    <tr>
+      <td><b>StarPitch 4.0</b></td>
+      <td>Flagship pitch competition platform for E-Cell SMVIT</td>
+      <td><code>React</code> <code>Tailwind</code> <code>Vite</code></td>
+      <td align="center"><a href="https://star-pitch-4-0.vercel.app/">Live</a></td>
+    </tr>
+    <tr>
+      <td><b>E-Cell Member Portal</b></td>
+      <td>Production auth &amp; onboarding app with Google OAuth</td>
+      <td><code>React</code> <code>Google OAuth</code> <code>Vercel</code></td>
+      <td align="center"><a href="https://ecell-executive-task.vercel.app/">Live</a> · <a href="https://github.com/hemantpranjal007/ecell-executive-task">Repo</a></td>
+    </tr>
+    <tr>
+      <td><b>AegisShield AI</b></td>
+      <td>Supply-chain disruption UI · <b>SAP Hackfest Grand Finale</b></td>
+      <td><code>React</code> <code>SAP UI5</code> <code>Fiori</code></td>
+      <td align="center"><sub>Showcase</sub></td>
+    </tr>
+    <tr>
+      <td><b>FireGuard AI</b></td>
+      <td>Real-time fire &amp; smoke YOLO11 pipeline · ElectroHack 4.0</td>
+      <td><code>Python</code> <code>YOLO11</code> <code>FastAPI</code></td>
+      <td align="center"><a href="https://github.com/hemantpranjal007/Fire-and-Smoke-Detector">Repo</a></td>
+    </tr>
+    <tr>
+      <td><b>Panchayat Library</b></td>
+      <td>Community library web platform</td>
+      <td><code>JavaScript</code> <code>Vercel</code></td>
+      <td align="center"><a href="https://panchayat-library-nine.vercel.app">Live</a> · <a href="https://github.com/hemantpranjal007/panchayat-library">Repo</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- Tech Inventory (Hotbar Slot Grid) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/inventory-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/inventory-light.svg">
+  <img alt="Tech Inventory — Languages, Frontend, Backend, AI, BI, DevOps" src="./assets/inventory-dark.svg" width="100%">
+</picture>
+
+<br/>
+
+<!-- Advancements Unlocked (Hackathons & Certifications) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/advancements-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/advancements-light.svg">
+  <img alt="Advancements Unlocked — Hackathons & Certifications" src="./assets/advancements-dark.svg" width="100%">
+</picture>
+
+<br/>
+
+<!-- Live GitHub Stats (matching Minecraft palette, Light/Dark adaptive) -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=hemantpranjal007&show_icons=true&hide_border=true&bg_color=151716&title_color=78c63d&icon_color=f5c84b&text_color=e6e4dc&include_all_commits=true&count_private=true">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=hemantpranjal007&show_icons=true&hide_border=true&bg_color=f4f0e1&title_color=468d21&icon_color=a87209&text_color=2c261d&include_all_commits=true&count_private=true">
+    <img height="158" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=hemantpranjal007&show_icons=true&hide_border=true&bg_color=151716&title_color=78c63d&icon_color=f5c84b&text_color=e6e4dc&include_all_commits=true&count_private=true"/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=hemantpranjal007&hide_border=true&bg_color=151716&title_color=78c63d&text_color=e6e4dc&layout=compact&include_all_commits=true&count_private=true">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=hemantpranjal007&hide_border=true&bg_color=f4f0e1&title_color=468d21&text_color=2c261d&layout=compact&include_all_commits=true&count_private=true">
+    <img height="158" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hemantpranjal007&hide_border=true&bg_color=151716&title_color=78c63d&text_color=e6e4dc&layout=compact&include_all_commits=true&count_private=true"/>
+  </picture>
+</p>
+
+<br/>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=hemantpranjal007&label=WORLD+VISITS&color=78c63d&style=flat-square" alt="Profile Views"/>
+</p>
+
+<sub><b>Sir MVIT · Bengaluru, India</b> &nbsp;|&nbsp; Building one block at a time · Open to Frontend, Full-Stack &amp; Data Analytics opportunities</sub>
 
 </div>
