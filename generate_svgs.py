@@ -714,14 +714,12 @@ def build_hero(theme_name: str) -> str:
         badges = [
             ("LVL 2029", t["grass_top"], "#141f0d"),
             ("4+ HACKATHONS", t["gold"], "#261d06"),
-            ("75+ TESTS", t["diamond"], "#0e2230"),
             ("TOP 8 BLR · IIT-D", t["redstone"], "#2b100e"),
         ]
     else:
         badges = [
             ("LVL 2029", "#3c7e1a", "#fffdf5"),
             ("4+ HACKATHONS", "#b8790b", "#fffdf5"),
-            ("75+ TESTS", "#1b6ca6", "#fffdf5"),
             ("TOP 8 BLR · IIT-D", "#a82d27", "#fffdf5"),
         ]
     bx = 44
@@ -734,7 +732,7 @@ def build_hero(theme_name: str) -> str:
             f'<text x="{bx + bw / 2:.1f}" y="{strip_y + 18}" text-anchor="middle" '
             f'font-family="{MONO}" font-size="11" font-weight="800" fill="{fg_c}">{escape(label)}</text>'
         )
-        bx += int(bw) + 12
+        bx += int(bw) + 16
 
     # Tiny Minecraft HUD XP progress bar on the bottom right (with dark backing plate for high contrast!)
     xpb_x, xpb_y, xpb_w = 576, 250, 260
