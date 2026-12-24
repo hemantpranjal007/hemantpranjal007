@@ -1012,11 +1012,11 @@ def build_single_quest(card: dict, theme_name: str) -> str:
 
 
 # ---------------------------------------------------------------------------
-# 4. TECH INVENTORY (880 x 222) — Minecraft Hotbar Slot Matrix
+# 4. TECH INVENTORY (880 x 262) — Minecraft Hotbar Slot Matrix
 # ---------------------------------------------------------------------------
 def build_inventory(theme_name: str) -> str:
     t = THEMES[theme_name]
-    w, h = 880, 222
+    w, h = 880, 262
     p: list[str] = []
 
     p.append(pixel_panel(0, 0, w, h, t["bg"], t["border_out"], t["bevel_hi"], t["bevel_lo"], b=3))
@@ -1044,11 +1044,11 @@ def build_inventory(theme_name: str) -> str:
             ["React.js", "Tailwind CSS", "Vite", "HTML5 / CSS3", "SAP UI5 / Fiori"],
         ),
         (
-            "BACKEND & AI",
+            "BACKEND",
             ICON_DIAMOND,
             {"B": "#1d5d8c", "W": "#b3e5ff", "D": "#123c5c"},
             t["diamond"],
-            ["Node.js", "Express.js", "FastAPI", "PostgreSQL", "YOLO11", "Power BI", "Tableau"],
+            ["Node.js", "Express.js", "FastAPI", "PostgreSQL"],
         ),
         (
             "DEVOPS & QA",
@@ -1056,6 +1056,13 @@ def build_inventory(theme_name: str) -> str:
             {"Y": "#f5c84b", "O": "#8b5a33"},
             t["gold"],
             ["Git & GitHub", "Docker", "GH Actions", "Vercel / Render", "Vitest", "Supertest"],
+        ),
+        (
+            "TOOLS",
+            ICON_COMPASS,
+            {"D": t["amethyst"], "W": "#f8f5df", "B": "#68bfff", "R": "#e0483e"},
+            t["amethyst"],
+            ["YOLO11", "Power BI", "Tableau"],
         ),
     ]
 
