@@ -19,9 +19,9 @@
 
 <!-- Player Profile Card (True-Color Pixel-Art Portrait, Spawn Info, Focus Tiers) -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hemantpranjal007/hemantpranjal007/main/assets/player-dark.svg?v=4">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hemantpranjal007/hemantpranjal007/main/assets/player-light.svg?v=4">
-  <img alt="Player Profile — Hemant Pranjal" src="https://raw.githubusercontent.com/hemantpranjal007/hemantpranjal007/main/assets/player-dark.svg?v=4" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/player-card-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/player-card-light.svg">
+  <img alt="Player Profile — Hemant Pranjal" src="./assets/player-card-dark.svg" width="100%">
 </picture>
 
 <br/>

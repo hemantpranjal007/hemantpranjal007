@@ -1168,7 +1168,7 @@ def build_advancements(theme_name: str) -> str:
 def main() -> None:
     builders = {
         "hero": build_hero,
-        "player": build_player,
+        "player-card": build_player,
         "quests-header": build_quests_header,
         "inventory": build_inventory,
         "advancements": build_advancements,
