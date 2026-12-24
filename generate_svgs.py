@@ -784,42 +784,36 @@ def build_player(theme_name: str) -> str:
 
     # Left avatar slot card
     p.append(pixel_panel(22, 56, 224, 190, t["panel"], t["border_out"], t["bevel_hi"], t["bevel_lo"], b=2))
-    # Dark CRT portrait frame with high-visibility 60x60 emerald pixel portrait (RLE-merged)
+    # True-color 60x60 pixel-art portrait from real GitHub studio photo (RLE-merged)
     slot_x, slot_y, slot_sz = 71, 64, 126
-    screen_bg = "#0a100c" if theme_name == "dark" else "#0d140f"
+    screen_bg = "#0d1a2e" if theme_name == "dark" else "#10213b"
     p.append(pixel_slot(slot_x, slot_y, slot_sz, slot_sz, t, fill=screen_bg))
-    matrix_path = Path(__file__).parent / "avatar_matrix.json"
-    matrix = json.loads(matrix_path.read_text(encoding="utf-8"))
-    dot_pal = [
-        "#10280e", "#1b4314", "#29611c", "#3c8024", "#54a02f",
-        "#71be3a", "#92d858", "#b5ec86", "#d8f8ba", "#f0ffde",
-    ]
-    cell = 2  # Exact integer 2px pitch (60 * 2 = 120px inside 126px slot -> 3px margin)
-    ox0 = slot_x + (slot_sz - len(matrix) * cell) // 2
-    oy0 = slot_y + (slot_sz - len(matrix) * cell) // 2
-    # Horizontal run-length merge per tone: tiny SVG size & zero hairline seams
-    level_rects: dict[int, list[str]] = {k: [] for k in range(1, len(dot_pal) + 1)}
-    for my, row in enumerate(matrix):
+    color_data = json.loads((Path(__file__).parent / "avatar_color.json").read_text(encoding="utf-8"))
+    grid = color_data["blue"]
+    cell = 2  # Exact integer 2px pitch (60 * 2 = 120px inside 126px slot -> 3px bezel margin)
+    ox0 = slot_x + (slot_sz - len(grid) * cell) // 2
+    oy0 = slot_y + (slot_sz - len(grid) * cell) // 2
+    color_rects: dict[str, list[str]] = {}
+    for my, row in enumerate(grid):
         n = len(row)
         mx = 0
         while mx < n:
-            lvl = row[mx]
-            if lvl == 0:
+            col = row[mx]
+            if not col:
                 mx += 1
                 continue
             run_end = mx + 1
-            while run_end < n and row[run_end] == lvl:
+            while run_end < n and row[run_end] == col:
                 run_end += 1
             rx = ox0 + mx * cell
             ry = oy0 + my * cell
             rw = (run_end - mx) * cell
-            level_rects[lvl].append(
+            color_rects.setdefault(col, []).append(
                 f'<rect x="{rx}" y="{ry}" width="{rw}" height="{cell}"/>'
             )
             mx = run_end
-    for lvl in range(1, len(dot_pal) + 1):
-        if level_rects[lvl]:
-            p.append(f'<g fill="{dot_pal[lvl - 1]}">{"".join(level_rects[lvl])}</g>')
+    for col, rects in color_rects.items():
+        p.append(f'<g fill="{col}">{"".join(rects)}</g>')
 
     # 5 Minecraft Hearts row
     heart_pal = {"#": "#e03e3e", "W": "#ffb3b3"}

@@ -17,11 +17,11 @@
   <a href="https://x.com/hemantpranjal07"><img src="https://img.shields.io/badge/X-1c1f1c?style=for-the-badge&logo=x&logoColor=f8f5df" alt="X"/></a>
 </p>
 
-<!-- Player Profile Card (Emerald CRT Pixel Portrait, Spawn Info, Focus Tiers) -->
+<!-- Player Profile Card (True-Color Pixel-Art Portrait, Spawn Info, Focus Tiers) -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hemantpranjal007/hemantpranjal007/main/assets/player-dark.svg?v=3">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hemantpranjal007/hemantpranjal007/main/assets/player-light.svg?v=3">
-  <img alt="Player Profile — Hemant Pranjal" src="https://raw.githubusercontent.com/hemantpranjal007/hemantpranjal007/main/assets/player-dark.svg?v=3" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hemantpranjal007/hemantpranjal007/main/assets/player-dark.svg?v=4">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hemantpranjal007/hemantpranjal007/main/assets/player-light.svg?v=4">
+  <img alt="Player Profile — Hemant Pranjal" src="https://raw.githubusercontent.com/hemantpranjal007/hemantpranjal007/main/assets/player-dark.svg?v=4" width="100%">
 </picture>
 
 <br/>
