@@ -15,6 +15,7 @@ with zero external font dependencies.
 
 from __future__ import annotations
 
+import json
 import os
 import random
 from pathlib import Path
@@ -783,28 +784,43 @@ def build_player(theme_name: str) -> str:
 
     # Left avatar slot card
     p.append(pixel_panel(22, 56, 224, 190, t["panel"], t["border_out"], t["bevel_hi"], t["bevel_lo"], b=2))
-    # Portrait frame with blue studio backdrop (homage to real GitHub avatar!)
-    p.append(pixel_slot(78, 72, 112, 112, t, fill="#1f5aa6"))
-    avatar_pal = {
-        "H": "#1d1a1a",  # dark hair
-        "S": "#d49a73",  # skin
-        "G": "#2c3034",  # glasses frame
-        "k": "#111315",  # eyes
-        "N": "#b87f5a",  # nose shade
-        "M": "#8f4e45",  # smile
-        "B": "#222428",  # black shirt
-        "R": "#d94f6d",  # red/pink lanyard
-        "W": "#f8f5df",  # ID badge
-    }
-    p.append(render_sprite(AVATAR_SPRITE, avatar_pal, 86, 80, 6))
+    # Dark CRT portrait frame with emerald dot-matrix generated from real GitHub photo
+    slot_x, slot_y, slot_sz = 71, 64, 126
+    screen_bg = "#0b110d" if theme_name == "dark" else "#0f1711"
+    p.append(pixel_slot(slot_x, slot_y, slot_sz, slot_sz, t, fill=screen_bg))
+    matrix_path = Path(__file__).parent / "avatar_matrix.json"
+    matrix = json.loads(matrix_path.read_text(encoding="utf-8"))
+    dot_pal = (
+        ["#1a3a16", "#2e6b21", "#51a12b", "#89db48", "#e2ffb8"]
+        if theme_name == "dark"
+        else ["#173413", "#2b621e", "#4d9829", "#7fd141", "#dcffae"]
+    )
+    cell = 3
+    ox0 = slot_x + (slot_sz - len(matrix) * cell) / 2
+    oy0 = slot_y + (slot_sz - len(matrix) * cell) / 2
+    # Group dots by color level to keep SVG super compact
+    level_rects: dict[int, list[str]] = {k: [] for k in range(1, 6)}
+    for my, row in enumerate(matrix):
+        for mx, lvl in enumerate(row):
+            if lvl == 0:
+                continue
+            ds = 2.0 if lvl <= 3 else 2.2
+            dx = ox0 + mx * cell + (cell - ds) / 2
+            dy = oy0 + my * cell + (cell - ds) / 2
+            level_rects[lvl].append(
+                f'<rect x="{dx:.2f}" y="{dy:.2f}" width="{ds:.2f}" height="{ds:.2f}"/>'
+            )
+    for lvl in range(1, 6):
+        if level_rects[lvl]:
+            p.append(f'<g fill="{dot_pal[lvl - 1]}">{"".join(level_rects[lvl])}</g>')
 
     # 5 Minecraft Hearts row
     heart_pal = {"#": "#e03e3e", "W": "#ffb3b3"}
     for i in range(5):
-        p.append(render_sprite(HEART_SPRITE, heart_pal, 81 + i * 22, 194, 2.5))
+        p.append(render_sprite(HEART_SPRITE, heart_pal, 81 + i * 22, 196, 2.5))
 
     p.append(
-        f'<text x="134" y="228" text-anchor="middle" font-family="{MONO}" font-size="11" '
+        f'<text x="134" y="229" text-anchor="middle" font-family="{MONO}" font-size="11" '
         f'font-weight="700" fill="{t["text_title"]}">HEMANT PRANJAL</text>'
     )
     p.append(
