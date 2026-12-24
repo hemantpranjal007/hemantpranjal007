@@ -784,33 +784,40 @@ def build_player(theme_name: str) -> str:
 
     # Left avatar slot card
     p.append(pixel_panel(22, 56, 224, 190, t["panel"], t["border_out"], t["bevel_hi"], t["bevel_lo"], b=2))
-    # Dark CRT portrait frame with emerald dot-matrix generated from real GitHub photo
+    # Dark CRT portrait frame with high-visibility 60x60 emerald pixel portrait (RLE-merged)
     slot_x, slot_y, slot_sz = 71, 64, 126
-    screen_bg = "#0b110d" if theme_name == "dark" else "#0f1711"
+    screen_bg = "#0a100c" if theme_name == "dark" else "#0d140f"
     p.append(pixel_slot(slot_x, slot_y, slot_sz, slot_sz, t, fill=screen_bg))
     matrix_path = Path(__file__).parent / "avatar_matrix.json"
     matrix = json.loads(matrix_path.read_text(encoding="utf-8"))
-    dot_pal = (
-        ["#1a3a16", "#2e6b21", "#51a12b", "#89db48", "#e2ffb8"]
-        if theme_name == "dark"
-        else ["#173413", "#2b621e", "#4d9829", "#7fd141", "#dcffae"]
-    )
-    cell = 3
-    ox0 = slot_x + (slot_sz - len(matrix) * cell) / 2
-    oy0 = slot_y + (slot_sz - len(matrix) * cell) / 2
-    # Group dots by color level to keep SVG super compact
-    level_rects: dict[int, list[str]] = {k: [] for k in range(1, 6)}
+    dot_pal = [
+        "#10280e", "#1b4314", "#29611c", "#3c8024", "#54a02f",
+        "#71be3a", "#92d858", "#b5ec86", "#d8f8ba", "#f0ffde",
+    ]
+    cell = 2  # Exact integer 2px pitch (60 * 2 = 120px inside 126px slot -> 3px margin)
+    ox0 = slot_x + (slot_sz - len(matrix) * cell) // 2
+    oy0 = slot_y + (slot_sz - len(matrix) * cell) // 2
+    # Horizontal run-length merge per tone: tiny SVG size & zero hairline seams
+    level_rects: dict[int, list[str]] = {k: [] for k in range(1, len(dot_pal) + 1)}
     for my, row in enumerate(matrix):
-        for mx, lvl in enumerate(row):
+        n = len(row)
+        mx = 0
+        while mx < n:
+            lvl = row[mx]
             if lvl == 0:
+                mx += 1
                 continue
-            ds = 2.0 if lvl <= 3 else 2.2
-            dx = ox0 + mx * cell + (cell - ds) / 2
-            dy = oy0 + my * cell + (cell - ds) / 2
+            run_end = mx + 1
+            while run_end < n and row[run_end] == lvl:
+                run_end += 1
+            rx = ox0 + mx * cell
+            ry = oy0 + my * cell
+            rw = (run_end - mx) * cell
             level_rects[lvl].append(
-                f'<rect x="{dx:.2f}" y="{dy:.2f}" width="{ds:.2f}" height="{ds:.2f}"/>'
+                f'<rect x="{rx}" y="{ry}" width="{rw}" height="{cell}"/>'
             )
-    for lvl in range(1, 6):
+            mx = run_end
+    for lvl in range(1, len(dot_pal) + 1):
         if level_rects[lvl]:
             p.append(f'<g fill="{dot_pal[lvl - 1]}">{"".join(level_rects[lvl])}</g>')
 
