@@ -26,12 +26,44 @@
 
 <br/>
 
-<!-- Featured Quests (2x2 Project Grid) -->
+<!-- Featured Quests Header + Individually Clickable 2x2 Quest Cards -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/quests-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/quests-light.svg">
-  <img alt="Featured Quests — Projects" src="./assets/quests-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/quests-header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/quests-header-light.svg">
+  <img alt="Featured Quests" src="./assets/quests-header-dark.svg" width="100%">
 </picture>
+
+<p align="center">
+  <a href="https://stockroom-inventory-system.onrender.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/quest-stockroom-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/quest-stockroom-light.svg">
+      <img alt="Stockroom — Open Live Demo" src="./assets/quest-stockroom-dark.svg" width="49%">
+    </picture>
+  </a>&nbsp;
+  <a href="https://star-pitch-4-0.vercel.app/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/quest-ecell-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/quest-ecell-light.svg">
+      <img alt="E-Cell Platforms — StarPitch 4.0 Live Demo" src="./assets/quest-ecell-dark.svg" width="49%">
+    </picture>
+  </a>
+  <br/>
+  <a href="https://hemant-portfolio-eight.vercel.app/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/quest-aegis-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/quest-aegis-light.svg">
+      <img alt="AegisShield AI — Portfolio Showcase" src="./assets/quest-aegis-dark.svg" width="49%">
+    </picture>
+  </a>&nbsp;
+  <a href="https://github.com/hemantpranjal007/Fire-and-Smoke-Detector">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/quest-fireguard-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/quest-fireguard-light.svg">
+      <img alt="FireGuard AI — GitHub Repository" src="./assets/quest-fireguard-dark.svg" width="49%">
+    </picture>
+  </a>
+</p>
 
 <!-- Clickable Project Quick Links -->
 <table width="100%">

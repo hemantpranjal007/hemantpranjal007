@@ -663,8 +663,8 @@ def build_hero(theme_name: str) -> str:
         )
     )
     p.append(
-        f'<rect x="{pill_x + 12}" y="{pill_y + 9}" width="8" height="8" fill="{t["grass_hi"] if theme_name == "dark" else t["accent"]}">'
-        f'<animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>'
+        f'<rect x="{pill_x + 12}" y="{pill_y + 9}" width="8" height="8" fill="{"#ef4444" if theme_name == "dark" else "#dc2626"}">'
+        f'<animate attributeName="opacity" values="1;0.15;1" dur="1.2s" repeatCount="indefinite"/>'
         f"</rect>"
     )
     p.append(
@@ -695,7 +695,7 @@ def build_hero(theme_name: str) -> str:
 
     # Role subtitle + school line (with crisp readability backdrop on light hills)
     if theme_name == "light":
-        p.append(f'<rect x="38" y="177" width="440" height="46" fill="#182911" opacity="0.72"/>')
+        p.append(f'<rect x="38" y="177" width="372" height="46" fill="#182911" opacity="0.72"/>')
         p.append(f'<rect x="38" y="177" width="4" height="46" fill="{t["grass_hi"]}"/>')
     p.append(
         f'<text x="46" y="195" font-family="{MONO}" font-size="15" font-weight="700" '
@@ -705,7 +705,7 @@ def build_hero(theme_name: str) -> str:
     p.append(
         f'<text x="46" y="216" font-family="{MONO}" font-size="12" '
         f'fill="{t["text_muted"] if theme_name == "dark" else "#e2f0d5"}">'
-        f"B.E. CSE '29 @ Sir MVIT  ·  Bengaluru, IN  ·  CGPA 8.13</text>"
+        f"B.E. CSE '29 @ Sir MVIT  ·  Bengaluru, IN</text>"
     )
 
     # Bottom XP-style stat strip embedded neatly into the stone/dirt ground!
@@ -747,11 +747,11 @@ def build_hero(theme_name: str) -> str:
     )
     p.append(f'<rect x="{xpb_x}" y="{xpb_y + 12}" width="{xpb_w}" height="14" fill="#0a0d0b"/>')
     p.append(f'<rect x="{xpb_x + 2}" y="{xpb_y + 14}" width="{xpb_w - 4}" height="10" fill="#182414"/>')
-    for seg in range(13):
-        sx = xpb_x + 4 + seg * 19
-        filled = seg < 6
+    for seg in range(8):
+        sx = xpb_x + 4 + seg * 32
+        filled = seg < 3
         fc = "#87d94a" if filled else "#283a21"
-        p.append(f'<rect x="{sx}" y="{xpb_y + 16}" width="16" height="6" fill="{fc}"/>')
+        p.append(f'<rect x="{sx}" y="{xpb_y + 16}" width="28" height="6" fill="{fc}"/>')
 
     p.append("</g>")
     # Crisp inner border
@@ -864,120 +864,151 @@ def build_player(theme_name: str) -> str:
 
 
 # ---------------------------------------------------------------------------
-# 3. FEATURED BUILDS (880 x 308) — 2x2 Quest Board Grid
+# 3. FEATURED QUESTS — Header + 4 Individual Clickable Cards (2x2 Grid)
 # ---------------------------------------------------------------------------
-def build_quests(theme_name: str) -> str:
-    t = THEMES[theme_name]
-    w, h = 880, 308
-    p: list[str] = []
+QUEST_CARDS = [
+    {
+        "slug": "stockroom",
+        "num": "01",
+        "title": "STOCKROOM",
+        "tag": "FULL-STACK · DEC 2026",
+        "action": "↗ LIVE",
+        "accent_key": "accent",
+        "accent_soft_key": "accent_soft",
+        "icon": ICON_CHEST,
+        "pal_dark": {"O": "#4a2c14", "D": "#8b5a33", "Y": "#f5c84b", "W": "#fff3b0"},
+        "pal_light": {"O": "#4a2c14", "D": "#8b5a33", "Y": "#c98a0b", "W": "#f7d463"},
+        "line1": "Multi-tenant inventory & POS billing system",
+        "line2": "20 REST APIs · atomic checkout · 75+ tests",
+        "chips": ["React", "Node/Express", "Postgres", "Docker", "CI/CD"],
+    },
+    {
+        "slug": "ecell",
+        "num": "02",
+        "title": "E-CELL PLATFORMS",
+        "tag": "FRONTEND · DEC 2026",
+        "action": "↗ LIVE",
+        "accent_key": "gold",
+        "accent_soft_key": "gold_soft",
+        "icon": ICON_STAR,
+        "pal_dark": {"Y": "#f5c84b", "W": "#fff7cc"},
+        "pal_light": {"Y": "#c98a0b", "W": "#f7d463"},
+        "line1": "StarPitch 4.0 event site & Member Portal",
+        "line2": "Flagship pitch fest · Google OAuth onboarding",
+        "chips": ["React.js", "Tailwind", "Vite", "OAuth", "Vercel"],
+    },
+    {
+        "slug": "aegis",
+        "num": "03",
+        "title": "AEGISSHIELD AI",
+        "tag": "SAP HACKFEST FINALIST",
+        "action": "↗ PORTFOLIO",
+        "accent_key": "diamond",
+        "accent_soft_key": "diamond_soft",
+        "icon": ICON_SHIELD,
+        "pal_dark": {"B": "#1d5d8c", "D": "#68bfff", "W": "#e6f7ff"},
+        "pal_light": {"B": "#1d5d8c", "D": "#68bfff", "W": "#e6f7ff"},
+        "line1": "Supply-chain disruption decision platform",
+        "line2": "UI/UX lead (team of 4) · Grand Finale pick",
+        "chips": ["React", "SAP UI5", "Fiori", "Scenario UI"],
+    },
+    {
+        "slug": "fireguard",
+        "num": "04",
+        "title": "FIREGUARD AI",
+        "tag": "ELECTROHACK 4.0 · 24H",
+        "action": "↗ REPO",
+        "accent_key": "redstone",
+        "accent_soft_key": "redstone_soft",
+        "icon": ICON_FLAME,
+        "pal_dark": {"R": "#e0483e", "Y": "#f7b731", "W": "#fff3b0"},
+        "pal_light": {"R": "#d63b31", "Y": "#e69a12", "W": "#fff3b0"},
+        "line1": "Real-time fire & smoke hazard detection",
+        "line2": "190+ frames · YOLO11 (0.74 P · 0.59 mAP50)",
+        "chips": ["Python", "YOLO11", "PyTorch", "OpenCV", "FastAPI"],
+    },
+]
 
-    p.append(pixel_panel(0, 0, w, h, t["bg"], t["border_out"], t["bevel_hi"], t["bevel_lo"], b=3))
-    p.append(f'<rect x="3" y="3" width="{w - 6}" height="38" fill="{t["panel"]}"/>')
-    p.append(f'<rect x="3" y="39" width="{w - 6}" height="2" fill="{t["divider"]}"/>')
-    p.append(render_pixel_text("FEATURED QUESTS", x=22, y=15, scale=2, fill=t["gold"], shadow=t["text_shadow"], shadow_offset=1))
+
+def build_quests_header(theme_name: str) -> str:
+    t = THEMES[theme_name]
+    w, h = 880, 44
+    p: list[str] = []
+    p.append(pixel_panel(0, 0, w, h, t["panel"], t["border_out"], t["bevel_hi"], t["bevel_lo"], b=3))
+    p.append(
+        render_pixel_text(
+            "FEATURED QUESTS", x=22, y=15, scale=2,
+            fill=t["gold"], shadow=t["text_shadow"], shadow_offset=1,
+        )
+    )
     p.append(
         f'<text x="{w - 22}" y="26" text-anchor="end" font-family="{MONO}" font-size="11" '
-        f'font-weight="600" fill="{t["text_dim"]}">4 shipped builds · links below</text>'
+        f'font-weight="600" fill="{t["text_dim"]}">click any quest card to open</text>'
     )
+    return svg_wrap(w, h, "".join(p), title="Featured Quests")
 
-    cards = [
-        {
-            "num": "01",
-            "title": "STOCKROOM",
-            "tag": "FULL-STACK · DEC 2026",
-            "accent": t["accent"],
-            "accent_soft": t["accent_soft"],
-            "icon": ICON_CHEST,
-            "pal": {"O": "#4a2c14", "D": "#8b5a33", "Y": "#f5c84b", "W": "#fff3b0"},
-            "line1": "Multi-tenant inventory & POS billing system",
-            "line2": "20 REST APIs · atomic checkout · 75+ tests",
-            "chips": ["React", "Node/Express", "Postgres", "Docker", "CI/CD"],
-        },
-        {
-            "num": "02",
-            "title": "E-CELL PLATFORMS",
-            "tag": "FRONTEND · DEC 2026",
-            "accent": t["gold"],
-            "accent_soft": t["gold_soft"],
-            "icon": ICON_STAR,
-            "pal": {"Y": "#f5c84b", "W": "#fff7cc"} if theme_name == "dark" else {"Y": "#c98a0b", "W": "#f7d463"},
-            "line1": "StarPitch 4.0 event site & Member Portal",
-            "line2": "Flagship pitch fest · Google OAuth onboarding",
-            "chips": ["React.js", "Tailwind", "Vite", "OAuth", "Vercel"],
-        },
-        {
-            "num": "03",
-            "title": "AEGISSHIELD AI",
-            "tag": "SAP HACKFEST FINALIST",
-            "accent": t["diamond"],
-            "accent_soft": t["diamond_soft"],
-            "icon": ICON_SHIELD,
-            "pal": {"B": "#1d5d8c", "D": "#68bfff", "W": "#e6f7ff"},
-            "line1": "Supply-chain disruption decision platform",
-            "line2": "UI/UX lead (team of 4) · Grand Finale pick",
-            "chips": ["React", "SAP UI5", "Fiori", "Scenario UI"],
-        },
-        {
-            "num": "04",
-            "title": "FIREGUARD AI",
-            "tag": "ELECTROHACK 4.0 · 24H",
-            "accent": t["redstone"],
-            "accent_soft": t["redstone_soft"],
-            "icon": ICON_FLAME,
-            "pal": {"R": "#e0483e", "Y": "#f7b731", "W": "#fff3b0"},
-            "line1": "Real-time fire & smoke hazard detection",
-            "line2": "190+ frames · YOLO11 (0.74 P · 0.59 mAP50)",
-            "chips": ["Python", "YOLO11", "PyTorch", "OpenCV", "FastAPI"],
-        },
-    ]
 
-    cw, ch = 410, 118
-    positions = [(22, 56), (448, 56), (22, 180), (448, 180)]
-    for card, (cx, cy) in zip(cards, positions):
-        p.append(pixel_panel(cx, cy, cw, ch, t["panel"], t["border_out"], t["bevel_hi"], t["bevel_lo"], b=2))
-        # Left accent bar
-        p.append(f'<rect x="{cx + 2}" y="{cy + 2}" width="5" height="{ch - 4}" fill="{card["accent"]}"/>')
-        # Icon slot
-        p.append(pixel_slot(cx + 16, cy + 14, 34, 34, t))
-        p.append(render_sprite(card["icon"], card["pal"], cx + 21, cy + 19, 3))
-        # Title & number
-        p.append(
-            f'<text x="{cx + 60}" y="{cy + 28}" font-family="{MONO}" font-size="14" '
-            f'font-weight="800" fill="{t["text_title"]}">{escape(card["title"])}</text>'
-        )
-        p.append(
-            f'<text x="{cx + 60}" y="{cy + 43}" font-family="{MONO}" font-size="10" '
-            f'font-weight="700" fill="{card["accent"]}">{escape(card["tag"])}</text>'
-        )
-        p.append(
-            f'<text x="{cx + cw - 14}" y="{cy + 26}" text-anchor="end" font-family="{MONO}" '
-            f'font-size="11" font-weight="800" fill="{t["text_dim"]}">#{card["num"]}</text>'
-        )
-        # Body lines
-        p.append(
-            f'<text x="{cx + 16}" y="{cy + 65}" font-family="{MONO}" font-size="11" '
-            f'fill="{t["text_main"]}">{escape(card["line1"])}</text>'
-        )
-        p.append(
-            f'<text x="{cx + 16}" y="{cy + 81}" font-family="{MONO}" font-size="11" '
-            f'fill="{t["text_muted"]}">{escape(card["line2"])}</text>'
-        )
-        # Tech chips
-        chx = cx + 16
-        for chip in card["chips"]:
-            chw = len(chip) * 6.2 + 12
-            p.append(f'<rect x="{chx}" y="{cy + 91}" width="{chw:.0f}" height="18" fill="{card["accent_soft"]}"/>')
-            p.append(
-                f'<rect x="{chx}" y="{cy + 91}" width="{chw:.0f}" height="18" fill="none" '
-                f'stroke="{card["accent"]}" stroke-width="1" opacity="0.5"/>'
-            )
-            p.append(
-                f'<text x="{chx + chw / 2:.1f}" y="{cy + 103}" text-anchor="middle" '
-                f'font-family="{MONO}" font-size="9" font-weight="700" fill="{card["accent"]}">{escape(chip)}</text>'
-            )
-            chx += int(chw) + 6
+def build_single_quest(card: dict, theme_name: str) -> str:
+    t = THEMES[theme_name]
+    w, h = 432, 126
+    accent = t[card["accent_key"]]
+    accent_soft = t[card["accent_soft_key"]]
+    pal = card["pal_dark"] if theme_name == "dark" else card["pal_light"]
 
-    return svg_wrap(w, h, "".join(p), title="Hemant Pranjal — Featured Quests & Projects")
+    p: list[str] = []
+    p.append(pixel_panel(0, 0, w, h, t["panel"], t["border_out"], t["bevel_hi"], t["bevel_lo"], b=2))
+    # Left accent stripe
+    p.append(f'<rect x="2" y="2" width="5" height="{h - 4}" fill="{accent}"/>')
+    # Icon slot
+    p.append(pixel_slot(18, 16, 36, 36, t))
+    p.append(render_sprite(card["icon"], pal, 24, 22, 3))
+    # Title & tag
+    p.append(
+        f'<text x="64" y="30" font-family="{MONO}" font-size="14.5" '
+        f'font-weight="800" fill="{t["text_title"]}">{escape(card["title"])}</text>'
+    )
+    p.append(
+        f'<text x="64" y="46" font-family="{MONO}" font-size="10" '
+        f'font-weight="700" fill="{accent}">{escape(card["tag"])}</text>'
+    )
+    # Clickable action pill in top-right corner
+    action = card["action"]
+    aw = len(action) * 6.4 + 14
+    ax = w - 16 - aw
+    p.append(f'<rect x="{ax:.0f}" y="14" width="{aw:.0f}" height="20" fill="{accent_soft}"/>')
+    p.append(
+        f'<rect x="{ax:.0f}" y="14" width="{aw:.0f}" height="20" fill="none" '
+        f'stroke="{accent}" stroke-width="1"/>'
+    )
+    p.append(
+        f'<text x="{ax + aw / 2:.1f}" y="27.5" text-anchor="middle" font-family="{MONO}" '
+        f'font-size="9.5" font-weight="800" fill="{accent}">{escape(action)}</text>'
+    )
+    # Body lines
+    p.append(
+        f'<text x="18" y="70" font-family="{MONO}" font-size="11.5" '
+        f'fill="{t["text_main"]}">{escape(card["line1"])}</text>'
+    )
+    p.append(
+        f'<text x="18" y="86" font-family="{MONO}" font-size="11.5" '
+        f'fill="{t["text_muted"]}">{escape(card["line2"])}</text>'
+    )
+    # Tech chips
+    chx = 18
+    for chip in card["chips"]:
+        chw = len(chip) * 6.4 + 14
+        p.append(f'<rect x="{chx}" y="97" width="{chw:.0f}" height="18" fill="{accent_soft}"/>')
+        p.append(
+            f'<rect x="{chx}" y="97" width="{chw:.0f}" height="18" fill="none" '
+            f'stroke="{accent}" stroke-width="1" opacity="0.5"/>'
+        )
+        p.append(
+            f'<text x="{chx + chw / 2:.1f}" y="109" text-anchor="middle" '
+            f'font-family="{MONO}" font-size="9.2" font-weight="700" fill="{accent}">{escape(chip)}</text>'
+        )
+        chx += int(chw) + 6
+
+    return svg_wrap(w, h, "".join(p), title=f"{card['title']} — {card['action']}")
 
 
 # ---------------------------------------------------------------------------
@@ -1114,7 +1145,7 @@ def main() -> None:
     builders = {
         "hero": build_hero,
         "player": build_player,
-        "quests": build_quests,
+        "quests-header": build_quests_header,
         "inventory": build_inventory,
         "advancements": build_advancements,
     }
@@ -1122,6 +1153,13 @@ def main() -> None:
         for mode in ("dark", "light"):
             svg = fn(mode)
             out_path = OUT_DIR / f"{name}-{mode}.svg"
+            out_path.write_text(svg, encoding="utf-8")
+            print(f"wrote {out_path.relative_to(OUT_DIR.parent)} ({len(svg):,} bytes)")
+
+    for card in QUEST_CARDS:
+        for mode in ("dark", "light"):
+            svg = build_single_quest(card, mode)
+            out_path = OUT_DIR / f"quest-{card['slug']}-{mode}.svg"
             out_path.write_text(svg, encoding="utf-8")
             print(f"wrote {out_path.relative_to(OUT_DIR.parent)} ({len(svg):,} bytes)")
 
